@@ -11,14 +11,15 @@ $ curl -s https://raw.githubusercontent.com/Watuulo-Richard/Watuulo-Richard/mast
 ├── Born on 2000.10.10
 └── Joined Github on 2024.02.17
 
-$ waka stats --user Watuulo-Richard --from 2026-12-13 --to 2026-12-20
+$ waka stats --user Watuulo-Richard --from 2026-12-14 --to 2026-12-21
 
-         Go  │  77.98%  ████████████████     13 hrs 48 mins
-        MDX  │  17.37%  ███                   3 hrs 04 mins
-      Other  │   3.30%  █                     0 hr  35 mins
-     Prisma  │   1.12%                        0 hr  11 mins
- TypeScript  │   0.23%                        0 hr  02 mins
-    ~ Total ─┴─────────────────────────────> 17 hrs 6 mins
+         Go  │  84.42%  █████████████████    21 hrs 20 mins
+        MDX  │  12.16%  ██                    3 hrs 04 mins
+      Other  │   2.31%                        0 hr  35 mins
+     Prisma  │   0.79%                        0 hr  11 mins
+   Markdown  │   0.16%                        0 hr  02 mins
+ TypeScript  │   0.16%                        0 hr  02 mins
+    ~ Total ─┴─────────────────────────────> 24 hrs 41 mins
 
 $ ls Watuulo-Richard
 ├── README.md
@@ -38,4 +39,4 @@ $ ls Watuulo-Richard
 └── Databases
     └── MySQL       SQLite      MongoDB         Postgres         NeonDB
 ```
-###### This presentation is [updated](https://github.com/Watuulo-Richard/Watuulo-Richard) automatically every 2 hours, most recently on 20/12/2026 23:12:00 ( UTC±2 )
+###### This presentation is [updated](https://github.com/Watuulo-Richard/Watuulo-Richard) automatically every 2 hours, most recently on 21/12/2026 04:49:38 ( UTC±2 )
